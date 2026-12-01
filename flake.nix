@@ -185,6 +185,7 @@
           devShells.default = pkgs.mkShell {
             buildInputs = [
               pkgs.nh
+              pkgs.rom
               pkgs.nix-tree
               pkgs.nixd
               pkgs.git

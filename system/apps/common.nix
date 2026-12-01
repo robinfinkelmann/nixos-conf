@@ -32,7 +32,7 @@ in
           pkgs.nixfmt
           pkgs.nixpkgs-fmt
           pkgs.usbutils
-          pkgs.nix-output-monitor
+          pkgs.rom
           pkgs.nix-tree
           pkgs.smartmontools
           pkgs.nmap
