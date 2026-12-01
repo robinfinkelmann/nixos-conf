@@ -43,6 +43,7 @@ in
       # CAD / 3D
       pkgs.kicad
       pkgs.freecad
+      pkgs.bambu-studio
 
       # Astronomy
       pkgs.kstars
