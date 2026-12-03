@@ -21,6 +21,7 @@
     ./matrix.nix
     ./push.nix
     ./cache.nix
+    ../../system/services/vaultwarden
   ];
 
   networking = {
