@@ -60,9 +60,7 @@
           id = "pazjc-y3ysp";
           path = "/home/robin/music";
           devices = [
-            "fp4"
             "nix-desktop"
-            "tab"
             "nix-laptop"
           ];
           versioning = {

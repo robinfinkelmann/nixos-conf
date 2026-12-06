@@ -117,7 +117,11 @@ in
         options = [
           "defaults"
           "x-systemd.automount"
-          "noauto"
+          "x-systemd.mount-timeout=5s"
+          "timeo=14"
+          "retrans=2"
+          "soft"
+          "bg"
           "_netdev"
           "user"
           "noatime"

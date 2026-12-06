@@ -14,7 +14,7 @@
 
   services.vaultwarden = {
     enable = true;
-    backupDir = "/fast/vaultwarden/backup";
+    backupDir = "/var/local/vaultwarden/backup";
     # in order to avoid having  ADMIN_TOKEN in the nix store it can be also set with the help of an environment file
     # be aware that this file must be created by hand (or via secrets management like sops or agenix)
     # environmentFile = "/fast/vaultwarden/vaultwarden.env";

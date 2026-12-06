@@ -101,13 +101,13 @@ in
           pkgs.hunspellDicts.en_US
 
           # Files
+          pkgs.nautilus
           pkgs.nextcloud-client
           pkgs.obsidian
           pkgs.keepassxc
           pkgs.bitwarden-desktop
           pkgs.kdePackages.filelight
           pkgs.kdePackages.ark
-          pkgs.veracrypt
 
           # Other
           pkgs.tigervnc
