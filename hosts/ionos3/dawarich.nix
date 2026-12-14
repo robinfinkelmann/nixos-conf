@@ -5,7 +5,7 @@
   ...
 }:
 let
-  url = "cache.finkelmann.net";
+  url = "dawarich.finkelmann.net";
 in
 {
   services.nginx = {
@@ -21,10 +21,15 @@ in
         enableACME = true;
         forceSSL = true;
         locations."/" = {
-          proxyPass = "http://10.0.0.200";
+          proxyPass = "http://127.0.0.1:${toString config.services.dawarich.webPort}";
           proxyWebsockets = true;
         };
       };
     };
+  };
+  services.dawarich = {
+    enable = true;
+    localDomain = url;
+    configureNginx = false;
   };
 }

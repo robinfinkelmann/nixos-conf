@@ -20,7 +20,7 @@
     # Services
     ./matrix.nix
     ./push.nix
-    ./cache.nix
+    ./dawarich.nix
     ../../system/services/vaultwarden
   ];
 
