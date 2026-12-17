@@ -6,7 +6,7 @@
 # one could discover your public IP adress and/or spam you with "wants to share a folder".
 # FolderIDs are safe to share :)
 {
-  environment.systemPackages = [ pkgs.syncthingtray ];
+  #environment.systemPackages = [ pkgs.syncthingtray ]; # TODO broken, add when fixed
   services.syncthing = {
     enable = true;
     # key = config.age.secrets.syncthing.key;   # Allows persistance of your deviceID
