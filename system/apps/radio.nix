@@ -18,12 +18,13 @@ in
       pkgs.fldigi
       pkgs.chirp
       pkgs.uhd
-      pkgs.sdrangel
-      (pkgs.gnuradio.override {
-        extraPackages = with pkgs.gnuradioPackages; [
-          osmosdr
-        ];
-      })
+      # TODO broken, add again
+      #pkgs.sdrangel
+      #(pkgs.gnuradio.override {
+      #  extraPackages = with pkgs.gnuradioPackages; [
+      #    osmosdr
+      #  ];
+      #})
       pkgs.spdlog
     ];
 

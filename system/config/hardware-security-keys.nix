@@ -18,8 +18,9 @@ in
       pkgs.yubioath-flutter
       pkgs.yubikey-personalization
       pkgs.yubioath-flutter
-      pkgs.nitrokey-app2
-      pkgs.pynitrokey
+      # TODO broken, add again
+      #pkgs.nitrokey-app2
+      #pkgs.pynitrokey
     ];
     services.udev.packages = [ pkgs.yubikey-personalization ];
     hardware.onlykey.enable = true;

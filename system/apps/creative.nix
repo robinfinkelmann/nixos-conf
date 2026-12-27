@@ -19,7 +19,7 @@ in
       pkgs.obs-studio
       pkgs.kdePackages.kdenlive
       #pkgs.davinci-resolve
-      pkgs.handbrake
+      #pkgs.handbrake # TODO broken, add again
 
       # 3D
       pkgs.blender
