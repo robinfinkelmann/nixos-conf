@@ -51,7 +51,7 @@ in
             };
           in
           ''
-            add_header Content-Type application/json;
+            types {} default_type application/json;
             return 200 '${builtins.toJSON server}';
           '';
         locations."= /.well-known/matrix/client".extraConfig =
@@ -67,8 +67,8 @@ in
             # ACAO required to allow riot-web on any URL to request this json file
           in
           ''
-            add_header Content-Type application/json;
-            add_header Access-Control-Allow-Origin *;
+            types {} default_type application/json;
+		        add_header Access-Control-Allow-Origin *;
             return 200 '${builtins.toJSON client}';
           '';
         # forward all Matrix API calls to the synapse Matrix homeserver
