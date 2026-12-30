@@ -80,7 +80,7 @@ in
           # Media
           pkgs.vlc
           pkgs.kdePackages.gwenview
-          #pkgs.drawio # TODO broken, add again
+          pkgs.drawio
           pkgs.jellyfin-desktop
 
           # Web
@@ -95,7 +95,7 @@ in
           pkgs.kdePackages.okular
 
           # Office
-          #pkgs.libreoffice-qt # TODO broken, add again
+          pkgs.libreoffice-qt
           pkgs.hunspell
           pkgs.hunspellDicts.de_DE
           pkgs.hunspellDicts.en_US

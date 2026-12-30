@@ -19,7 +19,7 @@ in
     services.upower.enableWattsUpPro = true;
 
     services.udev.packages = [
-      #pkgs.platformio-core.udev # TODO broken, add again
+      pkgs.platformio-core.udev
       pkgs.openocd
     ];
 
