@@ -1,0 +1,25 @@
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 0 * * *" # runs every day at 00:00 UTC
+jobs:
+  print-content:
+    runs-on: ubuntu-latest
+    steps:
+      - name: checkout code
+        uses: actions/checkout@v7
+      - name: install lix
+        run: curl --proto '=https' --tlsv1.2 -sSf -L https://install.lix.systems/lix | sh -s -- install linux --no-confirm --init none
+      - name: update flake.lock
+        run: nix flake update
+      - name: check flake
+        run: echo "TODO"
+      - name: push changes
+        run: |
+          git config user.name "auto-update (bot)"
+          git config user.email "robinfinkelmann@noreply.codeberg.org"
+          git add .
+          if ! git diff --cached --quiet; then
+            git commit -m "auto-update (bot)"
+            git push origin HEAD:main
+          fi
