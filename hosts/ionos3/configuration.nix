@@ -22,6 +22,7 @@
     ./push.nix
     ./dawarich.nix
     ../../system/services/vaultwarden
+    ../../system/services/forgejo-runner
   ];
 
   networking = {
